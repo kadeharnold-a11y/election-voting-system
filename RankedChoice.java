@@ -44,7 +44,7 @@ public class RankedChoice implements CountingMethod {
     }
 
     private Candidate highestRemainingChoice(Ballot ballot, List<Candidate> remaining) {
-        for (Candidate c : ballot.getRankedChoices()) {
+        for (Candidate c : ballot.getRankedCandidates()) {
             if (remaining.contains(c)) {                            // contains() uses Candidate.equals()
                 return c;
             }
